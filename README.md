@@ -52,11 +52,4 @@ O middleware autentica o usuário; o controller obtém sua empresa no servidor e
 
 O teste cobre fluxo, validação, usuário não autenticado e tentativa de acesso entre empresas. `actingAs` simula a autenticação e não testa a emissão nem a validação de tokens Sanctum. Para produção, implemente cadastro seguro, verificação de vínculo e permissões por usuário, gerenciamento e revogação de tokens, HTTPS e cobertura de isolamento em todas as operações; considere segurança por linha no banco como proteção adicional.
 
-## Roteiro de 1h30
-
-1. **20 min:** desenhe os relacionamentos `User → Empresa → Licença` e examine as migrations.
-2. **30 min:** implemente criação e listagem, passando pela validação e pelas relações Eloquent.
-3. **20 min:** implemente atualização e explique por que a busca parte da empresa autenticada.
-4. **20 min:** rode o teste e acrescente um caso para um usuário sem empresa.
-
 Referências: [Laravel — autenticação Sanctum](https://laravel.com/docs/13.x/sanctum), [testes de banco](https://laravel.com/docs/13.x/database-testing).
